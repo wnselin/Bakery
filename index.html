@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Хлебное Место — дровяная пекарня в Москве с 1998 года</title>
+  <meta name="description" content="Хлебное Место — дровяная пекарня в Москве. Хлеб на закваске, круассаны и десерты из печи. Ул. Пшеничная, 15. Ежедневно 07:00–21:00.">
+  <link rel="canonical" href="https://wnselin.github.io/Bakery/">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#f3ede1">
+  <meta name="author" content="wnselin">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="Хлебное Место">
+  <meta property="og:title" content="Хлебное Место — дровяная пекарня в Москве с 1998 года">
+  <meta property="og:description" content="Хлеб на закваске, круассаны и десерты из дровяной печи. Ул. Пшеничная, 15. Ежедневно 07:00–21:00.">
+  <meta property="og:url" content="https://wnselin.github.io/Bakery/">
+  <meta property="og:image" content="https://wnselin.github.io/Bakery/assets/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Хлебное Место — дровяная пекарня в Москве">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Хлебное Место — дровяная пекарня в Москве с 1998 года">
+  <meta name="twitter:description" content="Хлеб на закваске, круассаны и десерты из дровяной печи. Ул. Пшеничная, 15. Ежедневно 07:00–21:00.">
+  <meta name="twitter:image" content="https://wnselin.github.io/Bakery/assets/og-image.jpg">
+
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant:wght@500;600;700&family=Golos+Text:wght@400;500;600&family=PT+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Bakery",
+    "name": "Хлебное Место",
+    "alternateName": "Khlebnoye Mesto",
+    "url": "https://wnselin.github.io/Bakery/",
+    "logo": "https://wnselin.github.io/Bakery/assets/icon-512.png",
+    "image": "https://wnselin.github.io/Bakery/assets/og-image.jpg",
+    "description": "Дровяная пекарня в Москве: хлеб на закваске, выпечка и десерты. Работаем с 1998 года.",
+    "foundingDate": "1998",
+    "telephone": "+7-495-123-45-67",
+    "email": "hi@hlebnoemesto.ru",
+    "priceRange": "₽₽",
+    "currenciesAccepted": "RUB",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "ул. Пшеничная, 15",
+      "addressLocality": "Москва",
+      "addressCountry": "RU"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "07:00",
+        "closes": "21:00"
+      }
+    ],
+    "servesCuisine": ["Хлеб", "Выпечка", "Десерты"],
+    "hasMenu": "https://wnselin.github.io/Bakery/#menu"
+  }
+  </script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="#top" aria-label="Хлебное Место — в начало страницы">
+        <img class="logo__img" src="assets/logo.png" alt="" width="44" height="36">
+        <span class="logo__text">Хлебное Место</span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Основная навигация">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="#about">О пекарне</a></li>
+          <li><a class="nav__link" href="#production">Производство</a></li>
+          <li><a class="nav__link" href="#menu">Меню</a></li>
+          <li><a class="nav__link" href="#contact">Контакты</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <span class="status" id="statusChip">
+          <span class="status__dot" aria-hidden="true"></span>
+          <span id="statusText">Открыто до 21:00</span>
+        </span>
+        <a class="button button--small header__cta" href="#contact">Заказать</a>
+        <button class="burger" id="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <h1 class="hero__title" id="hero-title">Хлеб из дровяной печи</h1>
+          <p class="hero__text">
+            «Хлебное Место» — небольшая пекарня в Москве. Замешиваем тесто в четыре утра,
+            печём на дровах и открываем двери в 07:00.
+          </p>
+          <div class="hero__actions">
+            <a class="button" href="#menu">Смотреть меню</a>
+          </div>
+        </div>
+
+        <div class="hero__visual">
+          <div class="hero__emblem">
+            <img src="assets/logo.png" alt="Логотип пекарни «Хлебное Место»: буханка хлеба с колосом" width="360" height="298">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="container about__inner">
+        <div class="about__head">
+          <h2 class="section-title" id="about-title">О пекарне</h2>
+          <p class="about__lead">
+            «Хлебное Место» — семейная пекарня на Пшеничной улице. Работаем с 1998 года:
+            пять человек в смене, две печи и закваска, которой больше двадцати лет.
+          </p>
+        </div>
+
+        <dl class="facts">
+          <div class="fact">
+            <dt>Печь</dt>
+            <dd>Дровяная, на берёзовых дровах, 240 °C.</dd>
+          </div>
+          <div class="fact">
+            <dt>Партии</dt>
+            <dd>Небольшие, выпекаем несколько раз в день.</dd>
+          </div>
+          <div class="fact">
+            <dt>Состав</dt>
+            <dd>Мука, вода, соль — без улучшителей и добавок.</dd>
+          </div>
+          <div class="fact">
+            <dt>Доставка</dt>
+            <dd>По Москве в течение 60 минут.</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="production" id="production" aria-labelledby="production-title">
+      <div class="container production__inner">
+        <div class="production__head">
+          <h2 class="section-title" id="production-title">Ночная смена</h2>
+          <p>Работа начинается ночью, чтобы к открытию витрина была полной.</p>
+        </div>
+
+        <ol class="schedule">
+          <li class="schedule__item">
+            <time class="schedule__time" datetime="03:45">03:45</time>
+            <div>
+              <h3>Закваска</h3>
+              <p>Подкармливаем закваску мукой и водой.</p>
+            </div>
+          </li>
+          <li class="schedule__item">
+            <time class="schedule__time" datetime="04:30">04:30</time>
+            <div>
+              <h3>Замес</h3>
+              <p>Замешиваем тесто вручную, партии по 20 кг.</p>
+            </div>
+          </li>
+          <li class="schedule__item">
+            <time class="schedule__time" datetime="06:15">06:15</time>
+            <div>
+              <h3>Выпечка</h3>
+              <p>Ставим хлеб в разогретую печь.</p>
+            </div>
+          </li>
+          <li class="schedule__item">
+            <time class="schedule__time" datetime="06:55">06:55</time>
+            <div>
+              <h3>Первая партия</h3>
+              <p>Выкладываем свежий хлеб на витрину.</p>
+            </div>
+          </li>
+          <li class="schedule__item">
+            <time class="schedule__time" datetime="07:00">07:00</time>
+            <div>
+              <h3>Открытие</h3>
+              <p>Начинаем продажи.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section menu" id="menu" aria-labelledby="menu-title">
+      <div class="container">
+        <div class="menu__head">
+          <h2 class="section-title" id="menu-title">Меню и цены</h2>
+          <p class="menu__note">Цены указаны в рублях.</p>
+        </div>
+
+        <div class="tabs" id="filters" role="group" aria-label="Категории меню">
+          <button class="tab is-active" type="button" data-filter="all" aria-pressed="true">Всё</button>
+          <button class="tab" type="button" data-filter="bread" aria-pressed="false">Хлеб</button>
+          <button class="tab" type="button" data-filter="pastry" aria-pressed="false">Выпечка</button>
+          <button class="tab" type="button" data-filter="sweet" aria-pressed="false">Сладости</button>
+        </div>
+
+        <div class="rows" id="menuGrid">
+          <article class="row" data-category="bread">
+            <div class="row__main">
+              <h3 class="row__name">Бородинский хлеб</h3>
+              <p class="row__desc">Ржаная мука, кориандр, тмин</p>
+            </div>
+            <span class="row__dots" aria-hidden="true"></span>
+            <span class="row__price">120 ₽</span>
+            <button class="row__add" type="button" data-title="Бородинский хлеб" data-price="120 ₽">В заказ</button>
+          </article>
+
+          <article class="row" data-category="bread">
+            <div class="row__main">
+              <h3 class="row__name">Багет французский</h3>
+              <p class="row__desc">Длинная холодная расстойка</p>
+            </div>
+            <span class="row__dots" aria-hidden="true"></span>
+            <span class="row__price">150 ₽</span>
+            <button class="row__add" type="button" data-title="Багет французский" data-price="150 ₽">В заказ</button>
+          </article>
+
+          <article class="row" data-category="bread">
+            <div class="row__main">
+              <h3 class="row__name">Бублик с маком</h3>
+              <p class="row__desc">Мягкий, с маковой начинкой</p>
+            </div>
+            <span class="row__dots" aria-hidden="true"></span>
+            <span class="row__price">90 ₽</span>
+            <button class="row__add" type="button" data-title="Бублик с маком" data-price="90 ₽">В заказ</button>
+          </article>
+
+          <article class="row" data-category="pastry">
+            <div class="row__main">
+              <h3 class="row__name">Круассан классик</h3>
+              <p class="row__desc">72 слоя, французское масло</p>
+            </div>
+            <span class="row__dots" aria-hidden="true"></span>
+            <span class="row__price">180 ₽</span>
+            <button class="row__add" type="button" data-title="Круассан классик" data-price="180 ₽">В заказ</button>
+          </article>
+
+          <article class="row" data-category="pastry">
+            <div class="row__main">
+              <h3 class="row__name">Крендель баварский</h3>
+              <p class="row__desc">Морская соль, тёмный солод</p>
+            </div>
+            <span class="row__dots" aria-hidden="true"></span>
+            <span class="row__price">160 ₽</span>
+            <button class="row__add" type="button" data-title="Крендель баварский" data-price="160 ₽">В заказ</button>
+          </article>
+
+          <article class="row" data-category="pastry">
+            <div class="row__main">
+              <h3 class="row__name">Пирожок с вишней</h3>
+              <p class="row__desc">Дрожжевое тесто, кисло-сладкая вишня</p>
+            </div>
+            <span class="row__dots" aria-hidden="true"></span>
+            <span class="row__price">110 ₽</span>
+            <button class="row__add" type="button" data-title="Пирожок с вишней" data-price="110 ₽">В заказ</button>
+          </article>
+
+          <article class="row" data-category="sweet">
+            <div class="row__main">
+              <h3 class="row__name">Капкейк ванильный</h3>
+              <p class="row__desc">Крем из сливочного сыра</p>
+            </div>
+            <span class="row__dots" aria-hidden="true"></span>
+            <span class="row__price">200 ₽</span>
+            <button class="row__add" type="button" data-title="Капкейк ванильный" data-price="200 ₽">В заказ</button>
+          </article>
+
+          <article class="row" data-category="sweet">
+            <div class="row__main">
+              <h3 class="row__name">Медовик</h3>
+              <p class="row__desc">Восемь коржей, сметанный крем</p>
+            </div>
+            <span class="row__dots" aria-hidden="true"></span>
+            <span class="row__price">320 ₽</span>
+            <button class="row__add" type="button" data-title="Медовик" data-price="320 ₽">В заказ</button>
+          </article>
+
+          <article class="row" data-category="sweet">
+            <div class="row__main">
+              <h3 class="row__name">Пончик шоколадный</h3>
+              <p class="row__desc">Глазурь из тёмного шоколада</p>
+            </div>
+            <span class="row__dots" aria-hidden="true"></span>
+            <span class="row__price">140 ₽</span>
+            <button class="row__add" type="button" data-title="Пончик шоколадный" data-price="140 ₽">В заказ</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container contact__inner">
+        <div class="contact__info">
+          <h2 class="section-title" id="contact-title">Контакты</h2>
+          <p class="contact__text">Принимаем заказы по телефону, почте и через форму.</p>
+
+          <dl class="info">
+            <div class="info__row">
+              <dt>Адрес</dt>
+              <dd>Москва, ул. Пшеничная, 15</dd>
+            </div>
+            <div class="info__row">
+              <dt>Телефон</dt>
+              <dd><a href="tel:+74951234567">+7 (495) 123-45-67</a></dd>
+            </div>
+            <div class="info__row">
+              <dt>Почта</dt>
+              <dd><a href="mailto:hi@hlebnoemesto.ru">hi@hlebnoemesto.ru</a></dd>
+            </div>
+            <div class="info__row">
+              <dt>Часы работы</dt>
+              <dd>Ежедневно, 07:00–21:00</dd>
+            </div>
+          </dl>
+        </div>
+
+        <form class="order-form" id="orderForm" novalidate>
+          <h3 class="order-form__title">Оставить заказ</h3>
+
+          <label class="field">
+            <span>Имя</span>
+            <input type="text" name="name" placeholder="Иван Иванов" autocomplete="name" required minlength="2">
+          </label>
+
+          <label class="field">
+            <span>Телефон</span>
+            <input type="tel" name="phone" placeholder="+7 (900) 000-00-00" autocomplete="tel" required>
+          </label>
+
+          <label class="field">
+            <span>Заказ</span>
+            <textarea name="message" rows="4" placeholder="Например: бородинский хлеб — 1 шт., круассаны — 6 шт."></textarea>
+          </label>
+
+          <button class="button button--full" type="submit">Отправить заявку</button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          <p class="order-form__note">Форма демонстрационная: данные не отправляются на сервер. Чтобы оформить заказ, позвоните нам.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="yearNow">2026</span> Хлебное Место</p>
+      <p class="footer__links">
+        <a href="https://github.com/wnselin/Bakery">Исходный код</a>
+        <span aria-hidden="true">·</span>
+        <a href="https://github.com/wnselin/Bakery/blob/main/LICENSE">Лицензия MIT</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
